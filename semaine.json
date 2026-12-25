@@ -1,68 +1,50 @@
 {
-  "lundi": "2026-12-21",
+  "lundi": "2026-12-28",
   "annonces": [
     {
-      "id": "uk_pib_t3",
-      "pays": "UK",
-      "nom": "PIB trimestriel",
-      "heure_paris": "2026-12-22T08:00",
-      "prevision": "0,7 % sur un trimestre",
-      "regle": "Favorable si conforme ou légèrement supérieur : croissance solide sans réveil de l'inflation. Impact indirect via la livre et les taux britanniques.",
-      "impact": "moyen"
+      "id": "jp_prod_ind",
+      "pays": "JP",
+      "nom": "Production industrielle",
+      "heure_paris": "2026-12-28T00:50",
+      "prevision": "+1,6 % sur un mois",
+      "regle": "Production au-dessus de la prévision : demande solide, favorable aux actions",
+      "impact": "faible"
     },
     {
-      "id": "us_pce_nov",
-      "pays": "US",
-      "nom": "Inflation PCE",
-      "heure_paris": "2026-12-23T14:30",
-      "prevision": "PCE sous-jacent : 0,2 % sur un mois",
-      "regle": "Favorable si inférieur ou égal aux attentes : cela réduit la probabilité d'une hausse de taux de la Fed en janvier.",
-      "impact": "fort"
+      "id": "jp_ventes_detail",
+      "pays": "JP",
+      "nom": "Ventes au détail",
+      "heure_paris": "2026-12-28T00:50",
+      "prevision": "+2,7 % sur un an",
+      "regle": "Consommation au-dessus de la prévision : favorable aux actions",
+      "impact": "faible"
     },
     {
-      "id": "us_pib_t3",
+      "id": "us_chicago_pmi",
       "pays": "US",
-      "nom": "PIB T3 final",
-      "heure_paris": "2026-12-23T14:30",
-      "prevision": "4,3 % annualisé",
-      "regle": "Favorable si conforme à 4,3 % : croissance solide sans surchauffe. Une révision haussière nette alimente la crainte de nouvelles hausses de taux.",
+      "nom": "PMI Chicago",
+      "heure_paris": "2026-12-30T15:45",
+      "prevision": "57",
+      "regle": "Au-dessus de la prévision et de 50 : activité solide, favorable aux actions",
+      "impact": "faible"
+    },
+    {
+      "id": "us_fomc_minutes",
+      "pays": "US",
+      "nom": "Minutes FOMC",
+      "heure_paris": "2026-12-30T20:00",
+      "prevision": "",
+      "regle": "Ton moins restrictif, avec une baisse des taux évoquée : favorable aux actions",
       "impact": "moyen"
     },
     {
       "id": "us_chomage_hebdo",
       "pays": "US",
       "nom": "Chômage hebdo",
-      "heure_paris": "2026-12-23T14:30",
-      "prevision": "188 000 inscriptions",
-      "regle": "Favorable si autour de 180 000 à 200 000 : marché du travail sain. Une hausse nette signalerait une faiblesse de l'emploi.",
+      "heure_paris": "2026-12-31T14:30",
+      "prevision": "185 000",
+      "regle": "Chiffre proche ou légèrement sous la prévision : emploi solide sans surchauffe, favorable aux actions",
       "impact": "moyen"
-    },
-    {
-      "id": "jp_ppi_services",
-      "pays": "JP",
-      "nom": "Prix production services",
-      "heure_paris": "2026-12-24T00:50",
-      "prevision": "4,0 % sur un an",
-      "regle": "Favorable si modéré ou inférieur aux attentes : moins de pression pour de nouvelles hausses de la BoJ, donc moins de risque de resserrement du carry trade.",
-      "impact": "faible"
-    },
-    {
-      "id": "jp_tokyo_cpi",
-      "pays": "JP",
-      "nom": "Inflation Tokyo",
-      "heure_paris": "2026-12-25T00:30",
-      "prevision": "Core 3,2 % sur un an",
-      "regle": "Favorable si inférieur ou égal aux attentes : cela limite les hausses de taux de la BoJ et soutient les actifs risqués.",
-      "impact": "moyen"
-    },
-    {
-      "id": "jp_chomage",
-      "pays": "JP",
-      "nom": "Taux chômage",
-      "heure_paris": "2026-12-25T00:30",
-      "prevision": "2,4 %",
-      "regle": "Favorable si stable : marché du travail sain sans tension salariale qui accélérerait la BoJ.",
-      "impact": "faible"
     }
   ]
 }
