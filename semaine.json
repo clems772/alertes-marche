@@ -1,50 +1,68 @@
 {
-  "lundi": "2026-11-09",
+  "lundi": "2026-12-21",
   "annonces": [
-    {
-      "id": "us_cpi_oct",
-      "pays": "US",
-      "nom": "Inflation CPI",
-      "heure_paris": "2026-11-10T14:30",
-      "prevision": "0,3 % sur un mois",
-      "regle": "Inflation (surtout sous-jacente) plus faible que prévu, ce qui réduit le risque de hausse de taux de la Fed en décembre",
-      "impact": "fort"
-    },
-    {
-      "id": "jp_ppi_oct",
-      "pays": "JP",
-      "nom": "PPI Japon",
-      "heure_paris": "2026-11-12T00:50",
-      "prevision": "",
-      "regle": "Hausse plus faible que prévu, ce qui réduit la pression sur la BoJ pour un nouveau relèvement de taux",
-      "impact": "faible"
-    },
     {
       "id": "uk_pib_t3",
       "pays": "UK",
-      "nom": "PIB britannique",
-      "heure_paris": "2026-11-12T08:00",
-      "prevision": "",
-      "regle": "Croissance solide mais sans surprise haussière excessive, car cela nourrirait les craintes d'une BoE plus restrictive",
+      "nom": "PIB T3 UK",
+      "heure_paris": "2026-12-22T08:00",
+      "prevision": "0,7 % sur un trimestre",
+      "regle": "Croissance confirmée ou supérieure au consensus : soutient la livre et la confiance, modérément favorable aux actions.",
+      "impact": "moyen"
+    },
+    {
+      "id": "us_pce_nov",
+      "pays": "US",
+      "nom": "Inflation PCE",
+      "heure_paris": "2026-12-23T14:30",
+      "prevision": "3,7 % sur un an (sous-jacent 3,3 %)",
+      "regle": "PCE headline et sous-jacent inférieurs au consensus : réduit le risque de hausse de taux de la Fed en janvier. Un chiffre supérieur est défavorable.",
+      "impact": "fort"
+    },
+    {
+      "id": "us_pib_t3",
+      "pays": "US",
+      "nom": "PIB T3 US",
+      "heure_paris": "2026-12-23T14:30",
+      "prevision": "4,3 % annualisé",
+      "regle": "Croissance solide, confirmée ou légèrement supérieure, sans déflateur de prix plus élevé : favorable. Une forte surprise haussière avec inflation plus élevée alimente les craintes de hausse des taux.",
       "impact": "moyen"
     },
     {
       "id": "us_chomage_hebdo",
       "pays": "US",
-      "nom": "Chômage hebdo",
-      "heure_paris": "2026-11-12T14:30",
-      "prevision": "193 000",
-      "regle": "Proche du consensus, sans forte hausse ni forte baisse",
+      "nom": "Chômage hebdo US",
+      "heure_paris": "2026-12-23T14:30",
+      "prevision": "188 000",
+      "regle": "Inscriptions faibles et stables, sous 200 000 : marché du travail sain, favorable. Au-dessus de 230 000 : signal d'alerte sur l'emploi.",
       "impact": "moyen"
     },
     {
-      "id": "us_ppi_oct",
-      "pays": "US",
-      "nom": "Inflation PPI",
-      "heure_paris": "2026-11-13T14:30",
-      "prevision": "0,3 % sur un mois",
-      "regle": "Prix à la production plus faibles que prévu, ce qui limite la pression inflationniste",
-      "impact": "moyen_fort"
+      "id": "jp_ppi_services",
+      "pays": "JP",
+      "nom": "PPI services Japon",
+      "heure_paris": "2026-12-24T00:50",
+      "prevision": "4,0 % sur un an",
+      "regle": "Hausse modérée, proche du consensus : limite la pression sur la BoJ et soutient les actions japonaises. Un chiffre bien supérieur accélère le resserrement.",
+      "impact": "faible"
+    },
+    {
+      "id": "jp_chomage",
+      "pays": "JP",
+      "nom": "Chômage Japon",
+      "heure_paris": "2026-12-25T00:30",
+      "prevision": "2,4 %",
+      "regle": "Taux stable ou bas : emploi solide, favorable.",
+      "impact": "faible"
+    },
+    {
+      "id": "jp_cpi_tokyo",
+      "pays": "JP",
+      "nom": "CPI Tokyo",
+      "heure_paris": "2026-12-25T00:30",
+      "prevision": "3,2 % sur un an (hors produits frais)",
+      "regle": "Inflation proche du consensus ou légèrement inférieure : évite un resserrement plus rapide de la BoJ, favorable aux actions.",
+      "impact": "faible"
     }
   ]
 }
