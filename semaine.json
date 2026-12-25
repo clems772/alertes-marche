@@ -4,10 +4,10 @@
     {
       "id": "uk_pib_t3",
       "pays": "UK",
-      "nom": "PIB T3 UK",
+      "nom": "PIB trimestriel",
       "heure_paris": "2026-12-22T08:00",
       "prevision": "0,7 % sur un trimestre",
-      "regle": "Croissance confirmée ou supérieure au consensus : soutient la livre et la confiance, modérément favorable aux actions.",
+      "regle": "Favorable si conforme ou légèrement supérieur : croissance solide sans réveil de l'inflation. Impact indirect via la livre et les taux britanniques.",
       "impact": "moyen"
     },
     {
@@ -15,53 +15,53 @@
       "pays": "US",
       "nom": "Inflation PCE",
       "heure_paris": "2026-12-23T14:30",
-      "prevision": "3,7 % sur un an (sous-jacent 3,3 %)",
-      "regle": "PCE headline et sous-jacent inférieurs au consensus : réduit le risque de hausse de taux de la Fed en janvier. Un chiffre supérieur est défavorable.",
+      "prevision": "PCE sous-jacent : 0,2 % sur un mois",
+      "regle": "Favorable si inférieur ou égal aux attentes : cela réduit la probabilité d'une hausse de taux de la Fed en janvier.",
       "impact": "fort"
     },
     {
       "id": "us_pib_t3",
       "pays": "US",
-      "nom": "PIB T3 US",
+      "nom": "PIB T3 final",
       "heure_paris": "2026-12-23T14:30",
       "prevision": "4,3 % annualisé",
-      "regle": "Croissance solide, confirmée ou légèrement supérieure, sans déflateur de prix plus élevé : favorable. Une forte surprise haussière avec inflation plus élevée alimente les craintes de hausse des taux.",
+      "regle": "Favorable si conforme à 4,3 % : croissance solide sans surchauffe. Une révision haussière nette alimente la crainte de nouvelles hausses de taux.",
       "impact": "moyen"
     },
     {
       "id": "us_chomage_hebdo",
       "pays": "US",
-      "nom": "Chômage hebdo US",
+      "nom": "Chômage hebdo",
       "heure_paris": "2026-12-23T14:30",
-      "prevision": "188 000",
-      "regle": "Inscriptions faibles et stables, sous 200 000 : marché du travail sain, favorable. Au-dessus de 230 000 : signal d'alerte sur l'emploi.",
+      "prevision": "188 000 inscriptions",
+      "regle": "Favorable si autour de 180 000 à 200 000 : marché du travail sain. Une hausse nette signalerait une faiblesse de l'emploi.",
       "impact": "moyen"
     },
     {
       "id": "jp_ppi_services",
       "pays": "JP",
-      "nom": "PPI services Japon",
+      "nom": "Prix production services",
       "heure_paris": "2026-12-24T00:50",
       "prevision": "4,0 % sur un an",
-      "regle": "Hausse modérée, proche du consensus : limite la pression sur la BoJ et soutient les actions japonaises. Un chiffre bien supérieur accélère le resserrement.",
+      "regle": "Favorable si modéré ou inférieur aux attentes : moins de pression pour de nouvelles hausses de la BoJ, donc moins de risque de resserrement du carry trade.",
       "impact": "faible"
+    },
+    {
+      "id": "jp_tokyo_cpi",
+      "pays": "JP",
+      "nom": "Inflation Tokyo",
+      "heure_paris": "2026-12-25T00:30",
+      "prevision": "Core 3,2 % sur un an",
+      "regle": "Favorable si inférieur ou égal aux attentes : cela limite les hausses de taux de la BoJ et soutient les actifs risqués.",
+      "impact": "moyen"
     },
     {
       "id": "jp_chomage",
       "pays": "JP",
-      "nom": "Chômage Japon",
+      "nom": "Taux chômage",
       "heure_paris": "2026-12-25T00:30",
       "prevision": "2,4 %",
-      "regle": "Taux stable ou bas : emploi solide, favorable.",
-      "impact": "faible"
-    },
-    {
-      "id": "jp_cpi_tokyo",
-      "pays": "JP",
-      "nom": "CPI Tokyo",
-      "heure_paris": "2026-12-25T00:30",
-      "prevision": "3,2 % sur un an (hors produits frais)",
-      "regle": "Inflation proche du consensus ou légèrement inférieure : évite un resserrement plus rapide de la BoJ, favorable aux actions.",
+      "regle": "Favorable si stable : marché du travail sain sans tension salariale qui accélérerait la BoJ.",
       "impact": "faible"
     }
   ]
