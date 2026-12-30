@@ -1,5 +1,7 @@
 {
-  "essais": {},
+  "essais": {
+    "us_fomc_minutes@2026-12-30T20:00": 1798657821.7246978
+  },
   "envoyes": [
     "jp_boj_decision@2026-10-30T04:00",
     "jp_boj_koeda@2026-10-15T03:30",
@@ -31,6 +33,7 @@
     "uk_ppi@2026-10-21T08:00",
     "uk_retail@2026-10-23T08:00",
     "us_adp@2026-11-04T14:15",
+    "us_chicago_pmi@2026-12-30T15:45",
     "us_chomage_hebdo@2026-10-15T14:30",
     "us_chomage_hebdo@2026-10-29T13:30",
     "us_chomage_hebdo@2026-11-12T14:30",
@@ -43,6 +46,7 @@
     "us_fed_decision@2026-10-28T19:00",
     "us_fed_warsh@2026-10-16T06:30",
     "us_fed_warsh@2026-10-28T19:30",
+    "us_fomc_minutes@2026-12-30T20:00",
     "us_ism_manuf@2026-11-02T16:00",
     "us_ism_services@2026-11-04T16:00",
     "us_jolts@2026-11-03T16:00",
