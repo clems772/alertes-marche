@@ -1,50 +1,68 @@
 {
-  "lundi": "2026-12-28",
+  "lundi": "2027-01-04",
   "annonces": [
     {
-      "id": "jp_prod_ind",
-      "pays": "JP",
-      "nom": "Production industrielle",
-      "heure_paris": "2026-12-28T00:50",
-      "prevision": "+1,6 % sur un mois",
-      "regle": "Production au-dessus de la prévision : demande solide, favorable aux actions",
-      "impact": "faible"
-    },
-    {
-      "id": "jp_ventes_detail",
-      "pays": "JP",
-      "nom": "Ventes au détail",
-      "heure_paris": "2026-12-28T00:50",
-      "prevision": "+2,7 % sur un an",
-      "regle": "Consommation au-dessus de la prévision : favorable aux actions",
-      "impact": "faible"
-    },
-    {
-      "id": "us_chicago_pmi",
+      "id": "us_ism_manuf",
       "pays": "US",
-      "nom": "PMI Chicago",
-      "heure_paris": "2026-12-30T15:45",
-      "prevision": "57",
-      "regle": "Au-dessus de la prévision et de 50 : activité solide, favorable aux actions",
-      "impact": "faible"
+      "nom": "ISM manufacturier",
+      "heure_paris": "2027-01-05T16:00",
+      "prevision": "55,1",
+      "regle": "Indice solide au-dessus de 50 sans flambée des prix payés ; des prix trop forts relancent la peur de hausses de taux.",
+      "impact": "moyen_fort"
     },
     {
-      "id": "us_fomc_minutes",
+      "id": "us_jolts",
       "pays": "US",
-      "nom": "Minutes FOMC",
-      "heure_paris": "2026-12-30T20:00",
-      "prevision": "",
-      "regle": "Ton moins restrictif, avec une baisse des taux évoquée : favorable aux actions",
+      "nom": "Offres d'emploi JOLTS",
+      "heure_paris": "2027-01-05T16:00",
+      "prevision": "7,75 M",
+      "regle": "Chiffre stable ou légèrement en baisse : marché du travail sain mais sans tension salariale.",
+      "impact": "moyen"
+    },
+    {
+      "id": "uk_pmi_services",
+      "pays": "UK",
+      "nom": "PMI services UK",
+      "heure_paris": "2027-01-06T10:30",
+      "prevision": "50,5",
+      "regle": "Confirmation ou révision à la hausse de l'estimation flash, qui évite une entrée en contraction.",
+      "impact": "moyen"
+    },
+    {
+      "id": "us_adp",
+      "pays": "US",
+      "nom": "Emploi ADP",
+      "heure_paris": "2027-01-06T14:15",
+      "prevision": "+45 000",
+      "regle": "Créations positives et modérées, qui confirment un marché du travail résilient sans surchauffe.",
       "impact": "moyen"
     },
     {
       "id": "us_chomage_hebdo",
       "pays": "US",
       "nom": "Chômage hebdo",
-      "heure_paris": "2026-12-31T14:30",
-      "prevision": "185 000",
-      "regle": "Chiffre proche ou légèrement sous la prévision : emploi solide sans surchauffe, favorable aux actions",
+      "heure_paris": "2027-01-07T14:30",
+      "prevision": "193 000",
+      "regle": "Niveau bas et stable : pas de détérioration de l'emploi, mais pas de tension extrême.",
       "impact": "moyen"
+    },
+    {
+      "id": "us_ism_services",
+      "pays": "US",
+      "nom": "ISM services",
+      "heure_paris": "2027-01-07T16:00",
+      "prevision": "55,3",
+      "regle": "Activité solide avec des prix payés en baisse : croissance sans pression sur les taux.",
+      "impact": "moyen_fort"
+    },
+    {
+      "id": "us_nfp",
+      "pays": "US",
+      "nom": "Emploi NFP",
+      "heure_paris": "2027-01-08T14:30",
+      "prevision": "+70 000 emplois, chômage 4,1 %",
+      "regle": "Créations positives et salaires modérés : ni récession, ni surchauffe qui pousserait la Fed à relever ses taux.",
+      "impact": "fort"
     }
   ]
 }
